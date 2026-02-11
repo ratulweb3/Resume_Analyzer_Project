@@ -1,0 +1,2 @@
+This project is an Artificial Intelligence and Machine Learning–based system that analyzes a user’s resume and recommends suitable job roles based on extracted skills and resume content.
+The system uses Natural Language Processing (NLP) techniques to clean and analyze resume text and applies TF-IDF vectorization with Cosine Similarity to match resumes with job descriptions.
